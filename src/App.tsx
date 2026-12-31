@@ -7,6 +7,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ChevronDown, Lock } from 'lucide-react';
 import { fetchCapsule, fetchStatus } from './api';
 import { AmbientMagic } from './components/AmbientMagic';
+import { AmbientMusic } from './components/AmbientMusic';
 import { AnimatedPhotoFrame } from './components/AnimatedPhotoFrame';
 import { FireworksCanvas } from './components/FireworksCanvas';
 import { StarfieldCanvas } from './components/StarfieldCanvas';
@@ -254,6 +255,7 @@ export default function App() {
         ))}
       </div>
       <AmbientMagic />
+      <AmbientMusic />
       <TapSparkles />
 
       {showTransition && (
