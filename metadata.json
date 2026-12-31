@@ -1,0 +1,6 @@
+{
+  "name": "The 12:00 Time Capsule",
+  "description": "A midnight New Year 2027 friendship time capsule featuring a server-validated IST countdown, interactive constellation, Polaroid memories, and personalized letters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
